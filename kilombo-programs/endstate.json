@@ -1,0 +1,380 @@
+{
+  "bot_states": [
+    {
+      "ID": 0,
+      "direction": -47.055628932981094,
+      "state": {
+        "BotsSeen": 1,
+        "Dance time": 0,
+        "Dancing": 0,
+        "RandomProb": 60,
+        "bots1": 0,
+        "bots2": 0,
+        "time": 126214
+      },
+      "x_position": 104.9850212386379,
+      "y_position": 146.90714151888051
+    },
+    {
+      "ID": 1,
+      "direction": 22.290636794929338,
+      "state": {
+        "BotsSeen": 0,
+        "Dance time": 0,
+        "Dancing": 0,
+        "RandomProb": 89,
+        "bots1": 0,
+        "bots2": 0,
+        "time": 126214
+      },
+      "x_position": 32.103673775826003,
+      "y_position": -196.4853441288443
+    },
+    {
+      "ID": 2,
+      "direction": -0.89910135792332779,
+      "state": {
+        "BotsSeen": 1,
+        "Dance time": 0,
+        "Dancing": 0,
+        "RandomProb": 78,
+        "bots1": 0,
+        "bots2": 0,
+        "time": 126214
+      },
+      "x_position": 22.915730985586386,
+      "y_position": 29.27488319317176
+    },
+    {
+      "ID": 3,
+      "direction": 77.699092574891807,
+      "state": {
+        "BotsSeen": 2,
+        "Dance time": 0,
+        "Dancing": 0,
+        "RandomProb": 42,
+        "bots1": 0,
+        "bots2": 0,
+        "time": 126214
+      },
+      "x_position": 24.152982064478511,
+      "y_position": 137.1440059854246
+    },
+    {
+      "ID": 4,
+      "direction": 49.656512488688314,
+      "state": {
+        "BotsSeen": 3,
+        "Dance time": 0,
+        "Dancing": 0,
+        "RandomProb": 58,
+        "bots1": 0,
+        "bots2": 0,
+        "time": 126214
+      },
+      "x_position": -80.589197691125406,
+      "y_position": 35.763668554266154
+    },
+    {
+      "ID": 5,
+      "direction": 20.158268934711693,
+      "state": {
+        "BotsSeen": 1,
+        "Dance time": 0,
+        "Dancing": 0,
+        "RandomProb": 66,
+        "bots1": 0,
+        "bots2": 0,
+        "time": 126214
+      },
+      "x_position": 49.438985522557175,
+      "y_position": -137.19728501154378
+    },
+    {
+      "ID": 6,
+      "direction": -83.790138079640087,
+      "state": {
+        "BotsSeen": 3,
+        "Dance time": 0,
+        "Dancing": 0,
+        "RandomProb": 60,
+        "bots1": 0,
+        "bots2": 0,
+        "time": 126214
+      },
+      "x_position": -151.70908315997352,
+      "y_position": 22.428276537579748
+    },
+    {
+      "ID": 7,
+      "direction": -24.409815565791344,
+      "state": {
+        "BotsSeen": 1,
+        "Dance time": 0,
+        "Dancing": 0,
+        "RandomProb": 52,
+        "bots1": 0,
+        "bots2": 0,
+        "time": 126214
+      },
+      "x_position": -132.2884186528037,
+      "y_position": -75.131100879198911
+    },
+    {
+      "ID": 8,
+      "direction": -27.444265061124248,
+      "state": {
+        "BotsSeen": 2,
+        "Dance time": 0,
+        "Dancing": 0,
+        "RandomProb": 24,
+        "bots1": 0,
+        "bots2": 0,
+        "time": 126214
+      },
+      "x_position": -88.565443402942421,
+      "y_position": 93.392781305055877
+    },
+    {
+      "ID": 9,
+      "direction": 71.775435802556203,
+      "state": {
+        "BotsSeen": 2,
+        "Dance time": 0,
+        "Dancing": 0,
+        "RandomProb": 59,
+        "bots1": 0,
+        "bots2": 0,
+        "time": 126214
+      },
+      "x_position": 186.48725795238562,
+      "y_position": 2.4032883560443317
+    },
+    {
+      "ID": 10,
+      "direction": -46.682353024129945,
+      "state": {
+        "BotsSeen": 2,
+        "Dance time": 0,
+        "Dancing": 0,
+        "RandomProb": 47,
+        "bots1": 0,
+        "bots2": 0,
+        "time": 126214
+      },
+      "x_position": -115.88066617353458,
+      "y_position": 31.952196722749335
+    },
+    {
+      "ID": 11,
+      "direction": 5.7919669605237445,
+      "state": {
+        "BotsSeen": 2,
+        "Dance time": 0,
+        "Dancing": 0,
+        "RandomProb": 37,
+        "bots1": 0,
+        "bots2": 0,
+        "time": 126214
+      },
+      "x_position": -115.70445989562056,
+      "y_position": 138.53564330592053
+    },
+    {
+      "ID": 12,
+      "direction": -4.9595774516795803,
+      "state": {
+        "BotsSeen": 2,
+        "Dance time": 0,
+        "Dancing": 0,
+        "RandomProb": 17,
+        "bots1": 0,
+        "bots2": 0,
+        "time": 126214
+      },
+      "x_position": -155.09734180055545,
+      "y_position": -34.937168432176243
+    },
+    {
+      "ID": 13,
+      "direction": -50.700039663029017,
+      "state": {
+        "BotsSeen": 2,
+        "Dance time": 0,
+        "Dancing": 0,
+        "RandomProb": 68,
+        "bots1": 0,
+        "bots2": 0,
+        "time": 126214
+      },
+      "x_position": -17.329559767005051,
+      "y_position": -2.3445005292284167
+    },
+    {
+      "ID": 14,
+      "direction": 2.7099429084338702,
+      "state": {
+        "BotsSeen": 4,
+        "Dance time": 0,
+        "Dancing": 0,
+        "RandomProb": 46,
+        "bots1": 0,
+        "bots2": 0,
+        "time": 126214
+      },
+      "x_position": -126.27595197519919,
+      "y_position": -13.404598607992323
+    },
+    {
+      "ID": 15,
+      "direction": -28.281689874017623,
+      "state": {
+        "BotsSeen": 4,
+        "Dance time": 0,
+        "Dancing": 0,
+        "RandomProb": 77,
+        "bots1": 0,
+        "bots2": 0,
+        "time": 126214
+      },
+      "x_position": 57.089599656524285,
+      "y_position": -56.349438830935952
+    },
+    {
+      "ID": 16,
+      "direction": 10.897480440647538,
+      "state": {
+        "BotsSeen": 1,
+        "Dance time": 0,
+        "Dancing": 0,
+        "RandomProb": 46,
+        "bots1": 0,
+        "bots2": 0,
+        "time": 126214
+      },
+      "x_position": -27.760551706717052,
+      "y_position": 89.487649709901973
+    },
+    {
+      "ID": 17,
+      "direction": -43.217608180264406,
+      "state": {
+        "BotsSeen": 3,
+        "Dance time": 0,
+        "Dancing": 0,
+        "RandomProb": 47,
+        "bots1": 0,
+        "bots2": 0,
+        "time": 126214
+      },
+      "x_position": 194.20638938101172,
+      "y_position": -44.760857118608499
+    },
+    {
+      "ID": 18,
+      "direction": -22.396065246424676,
+      "state": {
+        "BotsSeen": 1,
+        "Dance time": 0,
+        "Dancing": 0,
+        "RandomProb": 52,
+        "bots1": 0,
+        "bots2": 0,
+        "time": 126214
+      },
+      "x_position": 13.765500715359291,
+      "y_position": 173.18955837681236
+    },
+    {
+      "ID": 19,
+      "direction": 23.965982223402541,
+      "state": {
+        "BotsSeen": 2,
+        "Dance time": 0,
+        "Dancing": 0,
+        "RandomProb": 94,
+        "bots1": 0,
+        "bots2": 0,
+        "time": 126214
+      },
+      "x_position": 112.55301267917964,
+      "y_position": 66.444946419867676
+    },
+    {
+      "ID": 20,
+      "direction": -44.863628924297501,
+      "state": {
+        "BotsSeen": 1,
+        "Dance time": 0,
+        "Dancing": 0,
+        "RandomProb": 27,
+        "bots1": 0,
+        "bots2": 0,
+        "time": 126214
+      },
+      "x_position": -75.076422617614853,
+      "y_position": -70.553123917155986
+    },
+    {
+      "ID": 21,
+      "direction": -40.329452408550701,
+      "state": {
+        "BotsSeen": 3,
+        "Dance time": 0,
+        "Dancing": 0,
+        "RandomProb": 49,
+        "bots1": 0,
+        "bots2": 0,
+        "time": 126214
+      },
+      "x_position": 101.42463359670023,
+      "y_position": -113.64827795959319
+    },
+    {
+      "ID": 22,
+      "direction": 33.499829866561342,
+      "state": {
+        "BotsSeen": 3,
+        "Dance time": 0,
+        "Dancing": 0,
+        "RandomProb": 8,
+        "bots1": 0,
+        "bots2": 0,
+        "time": 126214
+      },
+      "x_position": 153.34659271433074,
+      "y_position": -35.531110941261971
+    },
+    {
+      "ID": 23,
+      "direction": 34.271037817484867,
+      "state": {
+        "BotsSeen": 2,
+        "Dance time": 0,
+        "Dancing": 0,
+        "RandomProb": 65,
+        "bots1": 0,
+        "bots2": 0,
+        "time": 126214
+      },
+      "x_position": -113.5853852068764,
+      "y_position": -46.441080650193328
+    },
+    {
+      "ID": 24,
+      "direction": 3.881668121983644,
+      "state": {
+        "BotsSeen": 1,
+        "Dance time": 0,
+        "Dancing": 0,
+        "RandomProb": 34,
+        "bots1": 0,
+        "bots2": 0,
+        "time": 126214
+      },
+      "x_position": -58.858955981540269,
+      "y_position": 70.36431941797396
+    }
+  ],
+  "ticks": 40300
+}
