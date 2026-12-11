@@ -1,0 +1,19 @@
+# conda env create -f environment.yml
+# conda env update -n simulations-analysis -f environment.yml --prune
+
+name: simulations-analysis
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.14
+  - pandas
+  - matplotlib
+  - ipykernel
+  - numpy
+  - scipy
+  - tqdm
+  - pyarrow
+  - pip
+  - pip:
+    - joblib
